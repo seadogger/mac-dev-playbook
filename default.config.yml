@@ -68,6 +68,7 @@ homebrew_installed_packages:
   - bfg
   - carthage
   - cask
+  - cloudflared
   - cocoapods
   - ddrescue
   - django-completion
@@ -121,6 +122,7 @@ homebrew_installed_packages:
 homebrew_cask_appdir: /Applications
 homebrew_cask_apps:
   - antigravity-cli
+  - antigravity-ide
   - blender
   - cadcraft
   - claude
@@ -129,9 +131,11 @@ homebrew_cask_apps:
   - codex-app
   - epic-games
   - ganttproject
+  - gcloud-cli
   - ghostty
   - google-chrome
   - google-drive
+  - google-gemini
   - grok-build
   - handbrake-app
   - lm-studio
