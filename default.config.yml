@@ -140,7 +140,6 @@ homebrew_cask_apps:
   - handbrake-app
   - lm-studio
   - logi-options+
-  - nextcloud
   - obs
   - obsidian
   - prusaslicer
@@ -163,6 +162,7 @@ homebrew_cask_apps:
 #  - docker-desktop      # Renamed from `docker`.
 #  - microsoft-office    # Removed 2026-08.
 #  - minecraft           # Removed 2026-08; Homebrew record cleared.
+#  - nextcloud           # Removed 2026-12.
 #  - vagrant
 #  - wireshark
 # Removed upstream / deprecated -- do not re-add as-is:
